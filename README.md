@@ -1,1 +1,1 @@
-# RacePal-Updater-Release
+# TunerPod-Updater-Release
